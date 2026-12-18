@@ -14,6 +14,7 @@
 | | |
 | --- | --- |
 | [cms](https://github.com/sailorcms/cms) | The CMS: the package you install, the admin, the CLI |
+| [site](https://github.com/sailorcms/site) | The marketing site, [sailorcms.io](https://sailorcms.io) |
 | [docs](https://github.com/sailorcms/docs) | The documentation, published at [sailorcms.io/docs](https://sailorcms.io/docs) |
 | [brand](https://github.com/sailorcms/brand) | Logo, colours, type and motion |
 
